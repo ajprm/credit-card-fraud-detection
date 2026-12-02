@@ -1,0 +1,5 @@
+dataset/
+notebooks/*_prepared.csv
+notebooks/creditcard.csv
+.ipynb_checkpoints/
+__pycache__/
